@@ -28,15 +28,13 @@ function spawnDungeon3Items() {
 	local ItemEventSpawner Spawner;
 
 	// Spawn armor at boots 10 seconds after skull lock.
-	Spawner = Spawn(class'ItemEventSpawner',,, vect(11218.932617, 11338.771484, 1018.700195));
+	// Rotation is const, so pass it to Spawn (Pitch, Yaw, Roll). Spawned items inherit it.
+	Spawner = Spawn(class'ItemEventSpawner',,, vect(11218.932617, 11338.771484, 1018.700195), rot(12, 15364, 3456));
 	if (Spawner != None)
 	{
 		Spawner.SpawnClass = class'Armor2';
 		Spawner.Tag = 'skullboom';
 		Spawner.SpawnDelay = 10.0;
-		Spawner.Rotation.Pitch = 12;
-        Spawner.Rotation.Roll  = 3456;
-        Spawner.Rotation.Yaw   = 15364;
 	}
 }
 
