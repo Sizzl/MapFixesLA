@@ -87,7 +87,8 @@ function fixMaps()
 		case "AS-GOLGOTHAAL":
 			F = Spawn(class'fix_GolgothaAL');
 			break;
-		case "AS-GOLGOTHA2AL":
+		case "AS-GOLGOTHA][AL":
+		case "AS-GOLGOTHA][XT5":
 			F = Spawn(class'fix_Golgotha2AL');
 			break;
 		case "AS-GUARDIA":
