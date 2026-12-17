@@ -75,6 +75,9 @@ function fixMaps()
 		case "AS-BRIDGE":
 			F = Spawn(class'fix_Bridge');
 			break;
+		case "AS-BRIDGEPV_BETA8":
+			F = Spawn(class'fix_BridgePV_beta8');
+			break;
 		case "AS-COLDERSTEEL":
 			F = Spawn(class'fix_Coldersteel');
 			break;
@@ -84,7 +87,8 @@ function fixMaps()
 		case "AS-GOLGOTHAAL":
 			F = Spawn(class'fix_GolgothaAL');
 			break;
-		case "AS-GOLGOTHA2AL":
+		case "AS-GOLGOTHA][AL":
+		case "AS-GOLGOTHA][XT5":
 			F = Spawn(class'fix_Golgotha2AL');
 			break;
 		case "AS-GUARDIA":
@@ -104,6 +108,15 @@ function fixMaps()
 			break;
 		case "AS-SUBMARINEBASE][":
 			F = Spawn(class'fix_Submarinebase2');
+			break;
+		case "AS-THEDUNGEON]L[AL":
+			F = Spawn(class'fix_TheDungeon3AL');
+			break;
+		case "AS-THEPROJECTEXT5":
+			F = Spawn(class'fix_TheProjectEXT5');
+			break;
+		case "AS-SAQQARAPE_BETA4A1":
+			F = Spawn(class'fix_SaqqaraPE_beta4a1');
 			break;
 		case "THEDUNGEON]L[BETA2":
 			F = Spawn(class'fix_TheDungeons3Betas');
